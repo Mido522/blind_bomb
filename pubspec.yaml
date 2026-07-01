@@ -1,0 +1,38 @@
+name: blind_bomb
+description: "Blind Bomb - a local 3-player party defusal game. No internet, no server: every phone procedurally generates the identical bomb from a shared Level + Puzzle Code."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  audioplayers: ^6.0.0
+  vibration: ^2.0.0
+  shared_preferences: ^2.2.3
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/audio/
+
+# NOTE on audio assets:
+# This project ships a SoundService that gracefully no-ops if an asset file
+# is missing, so the app builds and runs even before you've dropped in your
+# own .mp3 files. Add real files at the paths listed in lib/utils/constants.dart
+# under assets/audio/ to enable sound. See README.md for the exact filenames
+# expected (bomb_tick.mp3, explosion.mp3, victory.mp3, wire_cut.mp3, click.mp3,
+# countdown.mp3).

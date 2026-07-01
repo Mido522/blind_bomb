@@ -1,0 +1,65 @@
+{
+  "@@locale": "en",
+  "appTitle": "Blind Bomb",
+  "@appTitle": { "description": "Application name shown in menus and title bars." },
+
+  "menuPlay": "Play",
+  "@menuPlay": { "description": "Main menu Play button." },
+
+  "menuHowToPlay": "How To Play",
+  "@menuHowToPlay": {},
+
+  "menuSettings": "Settings",
+  "@menuSettings": {},
+
+  "menuCredits": "Credits",
+  "@menuCredits": {},
+
+  "roleBlind": "Blind",
+  "@roleBlind": {},
+
+  "roleDeaf": "Deaf",
+  "@roleDeaf": {},
+
+  "roleMute": "Mute",
+  "@roleMute": {},
+
+  "labelLevel": "Level",
+  "@labelLevel": {},
+
+  "labelPuzzleCode": "Puzzle Code",
+  "@labelPuzzleCode": {},
+
+  "buttonStartGame": "START GAME",
+  "@buttonStartGame": {},
+
+  "buttonPlayAgain": "Play Again",
+  "@buttonPlayAgain": {},
+
+  "buttonTryAgain": "Try Again",
+  "@buttonTryAgain": {},
+
+  "resultDefused": "DEFUSED",
+  "@resultDefused": {},
+
+  "resultExploded": "BOOM",
+  "@resultExploded": {},
+
+  "settingsMusicVolume": "Music volume",
+  "@settingsMusicVolume": {},
+
+  "settingsSoundVolume": "Sound effects volume",
+  "@settingsSoundVolume": {},
+
+  "settingsVibration": "Vibration",
+  "@settingsVibration": {},
+
+  "settingsDarkMode": "Dark mode",
+  "@settingsDarkMode": {},
+
+  "settingsLanguage": "Language",
+  "@settingsLanguage": {},
+
+  "criticalWarning": "⚠  CRITICAL — HURRY",
+  "@criticalWarning": {}
+}

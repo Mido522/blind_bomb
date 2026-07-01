@@ -1,0 +1,31 @@
+{
+  "@@locale": "ar",
+  "appTitle": "القنبلة العمياء",
+
+  "menuPlay": "العب",
+  "menuHowToPlay": "كيف تلعب",
+  "menuSettings": "الإعدادات",
+  "menuCredits": "الفريق",
+
+  "roleBlind": "أعمى",
+  "roleDeaf": "أصم",
+  "roleMute": "أبكم",
+
+  "labelLevel": "المستوى",
+  "labelPuzzleCode": "رمز اللغز",
+
+  "buttonStartGame": "ابدأ اللعبة",
+  "buttonPlayAgain": "العب مجددًا",
+  "buttonTryAgain": "حاول مجددًا",
+
+  "resultDefused": "تم نزع الفتيل",
+  "resultExploded": "بووم",
+
+  "settingsMusicVolume": "مستوى الموسيقى",
+  "settingsSoundVolume": "مستوى المؤثرات الصوتية",
+  "settingsVibration": "الاهتزاز",
+  "settingsDarkMode": "الوضع الداكن",
+  "settingsLanguage": "اللغة",
+
+  "criticalWarning": "⚠  خطر — أسرع"
+}
